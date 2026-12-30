@@ -1,0 +1,39 @@
+PASS: Language, unique H1, descriptive page title and meta description.
+PASS: Every image has descriptive alt text, dimensions and responsive WebP sources.
+  images/olive-ember-table-480.webp: 28,828 bytes (under 200 KB)
+  images/olive-ember-table-960.webp: 93,510 bytes (under 200 KB)
+PASS: Above-the-fold image has high fetch priority.
+PASS: 20 native links/controls in source order, working anchor targets, labels and valid ARIA references.
+PASS: Visible 3px focus styling, keyboard skip link, non-color active indicator and reduced-motion support.
+PASS: Body text: 10.84:1 (target 4.5:1)
+PASS: Secondary text: 7.13:1 (target 4.5:1)
+PASS: Secondary on panel: 7.71:1 (target 4.5:1)
+PASS: Booking note: 6.53:1 (target 4.5:1)
+PASS: Accent on cream: 5.99:1 (target 4.5:1)
+PASS: Price on card: 6.47:1 (target 4.5:1)
+PASS: Accent on dark: 6.40:1 (target 4.5:1)
+PASS: Hero description: 9.74:1 (target 4.5:1)
+PASS: Button label: 6.63:1 (target 4.5:1)
+PASS: Button hover label: 9.02:1 (target 4.5:1)
+PASS: Dish tag: 6.63:1 (target 4.5:1)
+PASS: Footer body: 9.54:1 (target 4.5:1)
+PASS: Footer small text: 8.92:1 (target 4.5:1)
+PASS: Fictional address: 8.32:1 (target 4.5:1)
+PASS: Placeholder: 7.32:1 (target 4.5:1)
+PASS: Input text: 12.01:1 (target 4.5:1)
+PASS: Input border vs panel: 4.73:1 (target 3:1)
+PASS: Input border vs input: 4.85:1 (target 3:1)
+PASS: Filter border: 4.38:1 (target 3:1)
+PASS: Filter hover: 9.76:1 (target 4.5:1)
+PASS: Active filter: 11.72:1 (target 4.5:1)
+PASS: Error text: 7.41:1 (target 4.5:1)
+PASS: Error border: 7.09:1 (target 3:1)
+PASS: Confirmation: 10.71:1 (target 4.5:1)
+PASS: Focus on cream: 10.84:1 (target 3:1)
+PASS: Focus on olive: 10.84:1 (target 3:1)
+PASS: 26 declared text, focus and control-border contrast combinations.
+  HTML + CSS + JS + olive-ember-table-480.webp: 68,435 bytes uncompressed
+  HTML + CSS + JS + olive-ember-table-960.webp: 133,117 bytes uncompressed
+PASS: Local stylesheet, deferred local scripts, no external font or library requests.
+All source-level accessibility and performance checks passed.
+Browser keyboard traversal and live performance timing are separate manual checks.

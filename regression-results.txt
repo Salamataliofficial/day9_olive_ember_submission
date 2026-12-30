@@ -1,0 +1,67 @@
+DAY 8 BASELINE — original simulated DOM tests
+PASS: Initial All state, six dishes, active highlight and visible filter controls.
+PASS: Click 1 (starters) — 2 visible; correct active button and count.
+PASS: Click 2 (mains) — 3 visible; correct active button and count.
+PASS: Click 3 (desserts) — 1 visible; correct active button and count.
+PASS: Click 4 (all) — 6 visible; correct active button and count.
+PASS: Click 5 (desserts) — 1 visible; correct active button and count.
+PASS: Click 6 (mains) — 3 visible; correct active button and count.
+PASS: Click 7 (starters) — 2 visible; correct active button and count.
+PASS: Click 8 (all) — 6 visible; correct active button and count.
+PASS: Same-filter repeat clicks and full-menu restoration.
+All four category buttons passed at least two simulated click tests.
+PASS: All four required fields reject blanks; inline errors and focus.
+PASS: Invalid name ("   ") rejected.
+PASS: Invalid phone ("abc123") rejected.
+PASS: Invalid phone ("123456789") rejected.
+PASS: Invalid phone ("1234567890123456") rejected.
+PASS: Invalid phone ("0300+1234567") rejected.
+PASS: Invalid phone ("0000000000") rejected.
+PASS: Invalid date ("2000-01-01") rejected.
+PASS: Invalid date ("2099-02-30") rejected.
+PASS: Invalid guests ("0") rejected.
+PASS: Invalid guests ("13") rejected.
+PASS: Invalid guests ("1.5") rejected.
+PASS: Invalid guests ("not a number") rejected.
+PASS: Today's date and valid phone accepted; optional blank note omitted.
+PASS: Guest bounds 1 and 12, future dates, note, safe text and repeat submission.
+PASS: Correcting an invalid field clears its error; a new success is shown only after submission.
+All booking validation and simulated DOM tests passed.
+
+DAY 9 REFACTORED — simulated DOM tests
+PASS: Initial All state, six dishes, active highlight and visible filter controls.
+PASS: Click 1 (starters) — 2 visible; correct active button and count.
+PASS: Click 2 (mains) — 3 visible; correct active button and count.
+PASS: Click 3 (desserts) — 1 visible; correct active button and count.
+PASS: Click 4 (all) — 6 visible; correct active button and count.
+PASS: Click 5 (desserts) — 1 visible; correct active button and count.
+PASS: Click 6 (mains) — 3 visible; correct active button and count.
+PASS: Click 7 (starters) — 2 visible; correct active button and count.
+PASS: Click 8 (all) — 6 visible; correct active button and count.
+PASS: Same-filter repeat clicks and full-menu restoration.
+All four category buttons passed at least two simulated click tests.
+PASS: All four required fields reject blanks; inline errors and focus.
+PASS: Invalid name ("   ") rejected.
+PASS: Invalid phone ("abc123") rejected.
+PASS: Invalid phone ("123456789") rejected.
+PASS: Invalid phone ("1234567890123456") rejected.
+PASS: Invalid phone ("0300+1234567") rejected.
+PASS: Invalid phone ("0000000000") rejected.
+PASS: Invalid date ("2000-01-01") rejected.
+PASS: Invalid date ("2099-02-30") rejected.
+PASS: Invalid guests ("0") rejected.
+PASS: Invalid guests ("13") rejected.
+PASS: Invalid guests ("1.5") rejected.
+PASS: Invalid guests ("not a number") rejected.
+PASS: Today's date and valid phone accepted; optional blank note omitted.
+PASS: Guest bounds 1 and 12, future dates, note, safe text and repeat submission.
+PASS: Correcting an invalid field clears its error; a new success is shown only after submission.
+All booking validation and simulated DOM tests passed.
+
+DAY 8 / DAY 9 SOURCE COMPARISON
+PASS: HTML is identical except six class renames and equivalent ampersand escaping.
+PASS: 2 responsive image files are byte-for-byte identical.
+PASS: Effective CSS selector declarations match in 72 viewport/media combinations.
+Scope: source declarations, not browser-computed styles or visual pixels.
+
+All executed tests passed. Live browser and physical keyboard verification pending.
